@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Présentation web de la plateforme MyTelecel Vitrine">
+  <defs>
+    <linearGradient id="bg-mtv" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B2239"/>
+      <stop offset="100%" stop-color="#0E385C"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#bg-mtv)"/>
+
+  <!-- Browser Window -->
+  <rect x="56" y="46" width="688" height="408" rx="14" fill="#F8FAFC" stroke="#2B5B84" stroke-width="1.5"/>
+  <rect x="56" y="46" width="688" height="40" rx="14" fill="#E2E8F0"/>
+  <rect x="56" y="72" width="688" height="14" fill="#E2E8F0"/>
+  <circle cx="82" cy="66" r="5" fill="#94A3B8"/>
+  <circle cx="100" cy="66" r="5" fill="#94A3B8"/>
+  <circle cx="118" cy="66" r="5" fill="#94A3B8"/>
+  <rect x="190" y="55" width="420" height="22" rx="11" fill="#FFFFFF"/>
+  <text x="400" y="70" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#475569">amadoutoure14.github.io/MyTelecelVitrine</text>
+
+  <!-- Hero copy inside browser -->
+  <text x="96" y="138" font-family="system-ui, -apple-system, sans-serif" font-size="13" font-weight="700" fill="#0284C7">MyTelecel</text>
+  <text x="96" y="192" font-family="system-ui, -apple-system, sans-serif" font-size="30" font-weight="800" fill="#0F172A">Offrir plus...</text>
+  <text x="96" y="226" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">Plateforme web dédiée au téléchargement</text>
+  <text x="96" y="248" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="#475569">et à la présentation de l'app MyTelecel.</text>
+
+  <!-- Download CTA mock -->
+  <rect x="96" y="282" width="196" height="46" rx="10" fill="#0284C7"/>
+  <text x="194" y="310" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#FFFFFF">Télécharger l'APK</text>
+
+  <text x="96" y="394" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#64748B">HTML5 • CSS3 • STATIQUE GITHUB PAGES</text>
+
+  <!-- Phone silhouette right side -->
+  <rect x="498" y="114" width="194" height="310" rx="24" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+  <rect x="514" y="138" width="162" height="262" rx="12" fill="#FFFFFF"/>
+  <text x="595" y="170" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="700" fill="#0F172A">MyTelecel</text>
+  <rect x="530" y="188" width="130" height="44" rx="8" fill="#E0F2FE"/>
+  <text x="595" y="214" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#0369A1">Offres &amp; Services</text>
+  <rect x="530" y="246" width="60" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="600" y="246" width="60" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="530" y="314" width="60" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <rect x="600" y="314" width="60" height="58" rx="8" fill="#F8FAFC" stroke="#CBD5E1"/>
+</svg>

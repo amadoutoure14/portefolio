@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Insigne AWS Certified Cloud Practitioner">
+  <rect width="120" height="120" rx="24" fill="#0F4C5C" fill-opacity="0.14"/>
+  <rect x="6" y="6" width="108" height="108" rx="20" fill="none" stroke="#0F4C5C" stroke-opacity="0.45" stroke-width="1.5"/>
+  <path d="M36 68 C29 68 24 62 24 55 C24 49 28 44 34 43 C36 33 45 27 56 27 C68 27 78 36 79 48 C87 48 94 54 94 62 C94 70 87 76 79 76 H38 Z" fill="#0F4C5C"/>
+  <path d="M34 86 C48 94 70 94 86 85" fill="none" stroke="#C26D2D" stroke-width="4" stroke-linecap="round"/>
+  <path d="M81 82 L88 85 L84 92" fill="none" stroke="#C26D2D" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

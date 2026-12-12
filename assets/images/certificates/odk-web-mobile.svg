@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120" role="img" aria-label="Insigne Certificat Développeur Web Mobile Orange Digital Kalanso">
+  <rect width="120" height="120" rx="24" fill="#C26D2D" fill-opacity="0.12"/>
+  <rect x="6" y="6" width="108" height="108" rx="20" fill="none" stroke="#C26D2D" stroke-opacity="0.35" stroke-width="1.5"/>
+  <path d="M46 42 L28 60 L46 78" fill="none" stroke="#C26D2D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M74 42 L92 60 L74 78" fill="none" stroke="#C26D2D" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="65" y1="36" x2="55" y2="84" stroke="#0F4C5C" stroke-width="4.5" stroke-linecap="round"/>
+</svg>

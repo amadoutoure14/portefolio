@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Architecture multi-composants de la plateforme Köma">
+  <defs>
+    <linearGradient id="bg-koima" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#111821"/>
+      <stop offset="100%" stop-color="#182430"/>
+    </linearGradient>
+    <pattern id="grid-koima" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#ffffff" stroke-opacity="0.04" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#bg-koima)"/>
+  <rect width="800" height="500" rx="16" fill="url(#grid-koima)"/>
+
+  <!-- Header label -->
+  <rect x="44" y="36" width="140" height="28" rx="14" fill="#1F2E3D" stroke="#365066" stroke-width="1"/>
+  <circle cx="62" cy="50" r="4" fill="#34D399"/>
+  <text x="74" y="54" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#D1DCE5" letter-spacing="0.4">EN PRODUCTION</text>
+
+  <text x="756" y="54" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8B9EB0">4 COMPOSANTS • SOLO</text>
+
+  <!-- Central API Node -->
+  <rect x="285" y="108" width="230" height="96" rx="12" fill="#16222E" stroke="#4EA8B8" stroke-width="1.5"/>
+  <text x="307" y="136" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4EA8B8">BACKEND CENTRAL</text>
+  <text x="307" y="162" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="700" fill="#F3F6F9">koma_api</text>
+  <text x="307" y="185" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#9FB0C0">Java • API REST &amp; logique métier</text>
+
+  <!-- Connectors -->
+  <path d="M 340 204 L 340 242 L 165 242 L 165 278" fill="none" stroke="#4EA8B8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <path d="M 400 204 L 400 278" fill="none" stroke="#D98A4E" stroke-opacity="0.7" stroke-width="1.5"/>
+  <path d="M 460 204 L 460 242 L 635 242 L 635 278" fill="none" stroke="#4EA8B8" stroke-opacity="0.55" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+  <!-- Card 1: Mobile -->
+  <rect x="44" y="278" width="218" height="156" rx="12" fill="#182532" stroke="#2D4255" stroke-width="1.2"/>
+  <rect x="64" y="298" width="64" height="22" rx="6" fill="#102B33" stroke="#265B6B"/>
+  <text x="96" y="313" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#67C2D1">FLUTTER</text>
+  <text x="64" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F3F6F9">koma_mobile</text>
+  <text x="64" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">Application mobile</text>
+  <text x="64" y="388" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">Employés &amp; Commerçants</text>
+  <line x1="64" y1="406" x2="242" y2="406" stroke="#263848"/>
+  <text x="64" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7D91A4">Solde • Historique • Code PIN</text>
+
+  <!-- Card 2: Admin -->
+  <rect x="291" y="278" width="218" height="156" rx="12" fill="#182532" stroke="#5E432C" stroke-width="1.2"/>
+  <rect x="311" y="298" width="84" height="22" rx="6" fill="#2E2118" stroke="#6E4A2D"/>
+  <text x="353" y="313" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#E6A673">TYPESCRIPT</text>
+  <text x="311" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F3F6F9">koma_admin</text>
+  <text x="311" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">Interface d'administration</text>
+  <text x="311" y="388" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">&amp; pilotage entreprises</text>
+  <line x1="311" y1="406" x2="489" y2="406" stroke="#263848"/>
+  <text x="311" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7D91A4">Bénéficiaires • Recharges</text>
+
+  <!-- Card 3: Vitrine -->
+  <rect x="538" y="278" width="218" height="156" rx="12" fill="#182532" stroke="#2D4255" stroke-width="1.2"/>
+  <rect x="558" y="298" width="96" height="22" rx="6" fill="#1F2C38" stroke="#3B5166"/>
+  <text x="606" y="313" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#CBD5E1">HTML / CSS / JS</text>
+  <text x="558" y="346" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F3F6F9">koma_vitrine</text>
+  <text x="558" y="370" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">Site vitrine public</text>
+  <text x="558" y="388" font-family="system-ui, -apple-system, sans-serif" font-size="12" fill="#9FB0C0">Présentation B2B2C Mali</text>
+  <line x1="558" y1="406" x2="736" y2="406" stroke="#263848"/>
+  <text x="558" y="423" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7D91A4">Déployé sur GitHub Pages</text>
+</svg>

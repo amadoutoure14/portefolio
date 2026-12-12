@@ -1,0 +1,1195 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Amadou Touré — Software Developer | Information Systems &amp; Telecommunications</title>
+  <meta name="description" content="Portfolio d'Amadou Touré, développeur logiciel à Bamako (Mali) spécialisé en systèmes d'information, applications web et mobiles, API REST, automatisation et environnement télécom.">
+  <meta name="author" content="Amadou Touré">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0F4C5C" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0D1117" media="(prefers-color-scheme: dark)">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="fr_FR">
+  <meta property="og:title" content="Amadou Touré — Software Developer | Information Systems &amp; Telecommunications">
+  <meta property="og:description" content="Développeur logiciel à Bamako, Mali : conception d'applications web et mobiles, intégration d'API, systèmes de gestion et automatisation dans l'environnement télécom.">
+  <meta property="og:image" content="assets/images/profile.jpg">
+  <meta property="og:image:alt" content="Portrait professionnel d'Amadou Touré">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Amadou Touré — Software Developer">
+  <meta name="twitter:description" content="Solutions logicielles web &amp; mobiles, systèmes d'information et environnement télécom — Bamako, Mali.">
+  <meta name="twitter:image" content="assets/images/profile.jpg">
+
+  <!-- Favicon (relative paths for GitHub Pages compatibility) -->
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="assets/icons/monogram.svg" type="image/svg+xml">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Prevent theme flash when JavaScript is available -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('at-portfolio-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        var theme = saved === 'dark' || saved === 'light' ? saved : (prefersDark ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {
+        document.documentElement.setAttribute('data-theme', 'light');
+      }
+    })();
+  </script>
+
+  <!-- Stylesheets (relative paths) -->
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Aller au contenu principal</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#hero" class="brand" aria-label="Amadou Touré — Retour en haut de page">
+        <img src="assets/icons/monogram.svg" alt="" width="34" height="34" class="brand-mark">
+        <span class="brand-text">
+          <span class="brand-name">Amadou Touré</span>
+          <span class="brand-loc">Bamako, Mali</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Navigation principale">
+        <ul class="nav-list">
+          <li><a href="#apropos" class="nav-link">À propos</a></li>
+          <li><a href="#experiences" class="nav-link">Parcours</a></li>
+          <li><a href="#projets" class="nav-link">Réalisations</a></li>
+          <li><a href="#competences" class="nav-link">Compétences</a></li>
+          <li><a href="#formations" class="nav-link">Formations</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Activer le thème sombre" title="Changer de thème">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <a href="assets/documents/cv-amadou-toure.pdf" class="btn btn-sm btn-outline header-cv" download="CV-Amadou-Toure.pdf">
+          <span>CV</span>
+          <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+            <polyline points="7 10 12 15 17 10"></polyline>
+            <line x1="12" y1="15" x2="12" y2="3"></line>
+          </svg>
+        </a>
+
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav aria-label="Navigation mobile">
+        <ul class="mobile-nav-list">
+          <li><a href="#apropos" class="mobile-nav-link">À propos</a></li>
+          <li><a href="#experiences" class="mobile-nav-link">Parcours professionnel</a></li>
+          <li><a href="#projets" class="mobile-nav-link">Projets et réalisations</a></li>
+          <li><a href="#competences" class="mobile-nav-link">Compétences techniques</a></li>
+          <li><a href="#formations" class="mobile-nav-link">Formation et certifications</a></li>
+          <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+        </ul>
+        <div class="mobile-drawer-footer">
+          <a href="assets/documents/cv-amadou-toure.pdf" class="btn btn-primary btn-block" download="CV-Amadou-Toure.pdf">Télécharger mon CV (PDF)</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- SECTION 1 — HERO -->
+    <section class="hero-section" id="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="hero-meta">
+            <span class="location-pill">
+              <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              Bamako, Mali
+            </span>
+            <span class="role-tag">Software Developer | Information Systems &amp; Telecommunications</span>
+          </div>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-name">Amadou Touré</span>
+            <span class="hero-statement">Je conçois et développe des solutions numériques qui transforment des besoins concrets en applications utiles.</span>
+          </h1>
+
+          <p class="hero-lead">
+            Développeur logiciel avec une expérience professionnelle dans l'environnement des télécommunications. Je conçois des solutions de gestion, des applications web et mobiles, des intégrations d'API et des scripts d'automatisation informatiques, aussi bien de façon autonome qu'en équipe.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projets" class="btn btn-primary">
+              <span>Découvrir mes réalisations</span>
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="assets/documents/cv-amadou-toure.pdf" class="btn btn-outline" download="CV-Amadou-Toure.pdf">
+              <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                <polyline points="7 10 12 15 17 10"></polyline>
+                <line x1="12" y1="15" x2="12" y2="3"></line>
+              </svg>
+              <span>Télécharger mon CV</span>
+            </a>
+            <a href="#contact" class="btn btn-ghost">Me contacter</a>
+          </div>
+
+          <ul class="hero-pillars" aria-label="Points clés de positionnement">
+            <li class="pillar-item">
+              <span class="pillar-index">01</span>
+              <span>Applications web, mobiles &amp; API concrètes</span>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-index">02</span>
+              <span>Systèmes d'information &amp; environnement télécom</span>
+            </li>
+            <li class="pillar-item">
+              <span class="pillar-index">03</span>
+              <span>Réalisation autonome &amp; travail en équipe</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-visual reveal reveal-delay-1">
+          <figure class="portrait-frame">
+            <div class="portrait-media">
+              <img
+                src="assets/images/profile.jpg"
+                alt="Portrait professionnel d'Amadou Touré, développeur logiciel à Bamako"
+                width="1086"
+                height="1448"
+                class="portrait-img"
+              >
+            </div>
+            <figcaption class="portrait-caption">
+              <div class="caption-main">
+                <span class="caption-name">Amadou Touré</span>
+                <span class="caption-role">Assistant informatique · Telecel Mali</span>
+              </div>
+              <span class="caption-badge">AWS Certified</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 — À PROPOS -->
+    <section class="section" id="apropos" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-grid">
+          <div class="section-intro reveal">
+            <span class="section-eyebrow">01 / À propos</span>
+            <h2 class="section-title" id="about-heading">Un parcours ancré entre réseaux télécoms et développement logiciel</h2>
+          </div>
+
+          <div class="about-body reveal reveal-delay-1">
+            <p class="about-lead">
+              Issu d'une formation universitaire en <strong>réseaux et télécommunications</strong> à INTEC SUP (Bamako), j'ai complété ce socle par une formation intensive en <strong>développement web et mobile</strong> à Orange Digital Kalanso. Cette double approche me permet de comprendre aussi bien la logique d'une application que l'infrastructure réseau et système sur laquelle elle repose.
+            </p>
+            <p>
+              Aujourd'hui, au sein d'<strong>Alpha Télécommunication Mali (Telecel Mali)</strong> après un stage pratique début 2025, je travaille au quotidien au contact des systèmes d'information de l'opérateur. J'y développe des outils de gestion, j'automatise des tâches opérationnelles en Bash et je me familiarise avec des environnements télécoms exigeants comme l'Intelligent Network (IN) et le Convergent Billing System (CBS) de Huawei.
+            </p>
+            <p>
+              En parallèle de mon poste, je m'investis pleinement dans l'<strong>ingénierie logicielle appliquée</strong>. J'ai conçu et développé en autonomie des solutions complètes multi-composants comme <strong>Köma</strong> ou <strong>Coutura</strong>, tout en appréciant la rigueur des projets collaboratifs en équipe comme <strong>Parc</strong>. Certifié <strong>AWS Certified Cloud Practitioner</strong>, j'accorde une importance particulière à la clarté du code, à l'utilité réelle des fonctionnalités et à la maintenabilité des systèmes livrés.
+            </p>
+
+            <div class="about-highlights">
+              <article class="highlight-card">
+                <span class="highlight-label">Double culture technique</span>
+                <p>Compréhension des réseaux, systèmes Linux et plateformes télécoms alliée au développement Java, Flutter et Angular.</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-label">Du besoin au déploiement</span>
+                <p>Capacité à bâtir une solution de bout en bout (API, base de données, mobile et web) ou à contribuer au sein d'une équipe.</p>
+              </article>
+              <article class="highlight-card">
+                <span class="highlight-label">Cloud &amp; automatisation</span>
+                <p>Certification AWS Cloud Practitioner, conteneurisation Docker et automatisation de routines sous environnement Linux.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 — EXPÉRIENCES PROFESSIONNELLES -->
+    <section class="section section-alt" id="experiences" aria-labelledby="exp-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">02 / Expériences professionnelles</span>
+          <h2 class="section-title" id="exp-heading">Parcours en environnement opérateur télécom</h2>
+          <p class="section-subtitle">
+            Des immersions terrain sur le réseau fixe jusqu'au développement d'outils internes et à la découverte des systèmes cœur de facturation.
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item reveal">
+            <div class="timeline-aside">
+              <span class="timeline-date">Juillet 2025 – Présent</span>
+              <span class="timeline-badge badge-active">Poste actuel</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 class="timeline-role">Assistant informatique</h3>
+                  <p class="timeline-org">Alpha Télécommunication Mali — Telecel Mali</p>
+                </div>
+                <span class="timeline-loc">Bamako</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Développement de systèmes de gestion internes adaptés aux besoins opérationnels.</li>
+                <li>Automatisation de tâches informatiques récurrentes à l'aide de scripts Bash.</li>
+                <li>Contribution à la réalisation du site institutionnel de Telecel Mali.</li>
+                <li>Exposition professionnelle à l'environnement <strong>Intelligent Network (IN)</strong> et au <strong>Convergent Billing System (CBS)</strong> de Huawei.</li>
+                <li>Familiarisation avec les processus de facturation en temps réel, de création des offres et de gestion des abonnements.</li>
+                <li>Utilisation d'outils d'intelligence artificielle pour accompagner certains travaux de développement.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-chip">Systèmes de gestion</span>
+                <span class="tech-chip">Bash</span>
+                <span class="tech-chip">Huawei CBS</span>
+                <span class="tech-chip">Intelligent Network (IN)</span>
+                <span class="tech-chip">Développement assisté par IA</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-aside">
+              <span class="timeline-date">2 janvier – 28 février 2025</span>
+              <span class="timeline-badge">Stage</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 class="timeline-role">Stagiaire informatique</h3>
+                  <p class="timeline-org">Telecel Mali</p>
+                </div>
+                <span class="timeline-loc">Bamako</span>
+              </div>
+              <p class="timeline-desc">
+                Première immersion professionnelle au sein de l'environnement technique de l'opérateur. Découverte concrète de l'organisation des systèmes d'information, des outils d'exploitation et des flux de support technique en entreprise télécom.
+              </p>
+              <div class="tag-row">
+                <span class="tech-chip">Environnement opérateur</span>
+                <span class="tech-chip">Systèmes d'information</span>
+                <span class="tech-chip">Support technique</span>
+              </div>
+            </div>
+          </li>
+
+          <li class="timeline-item reveal">
+            <div class="timeline-aside">
+              <span class="timeline-date">11 mars – 10 mai 2024</span>
+              <span class="timeline-badge">Stage</span>
+            </div>
+            <div class="timeline-card">
+              <div class="timeline-card-head">
+                <div>
+                  <h3 class="timeline-role">Stage pratique — Département Réseau fixe (CTN1)</h3>
+                  <p class="timeline-org">SOTELMA-SA</p>
+                </div>
+                <span class="timeline-loc">Bamako</span>
+              </div>
+              <ul class="timeline-list">
+                <li>Observation et prise en main de l'environnement <strong>NGN</strong> (Next Generation Network) et des nœuds d'accès <strong>MSAN</strong>.</li>
+                <li>Participation aux opérations de provisionnement des abonnés sur le réseau fixe.</li>
+                <li>Surveillance de l'état des liaisons et diagnostic réseau de premier niveau.</li>
+              </ul>
+              <div class="tag-row">
+                <span class="tech-chip">NGN</span>
+                <span class="tech-chip">MSAN</span>
+                <span class="tech-chip">Provisionnement abonnés</span>
+                <span class="tech-chip">Diagnostic réseau</span>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECTION 4 — PROJETS ET RÉALISATIONS -->
+    <section class="section" id="projets" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">03 / Projets et réalisations</span>
+          <h2 class="section-title" id="projects-heading">Applications développées et contributions logicielles</h2>
+          <p class="section-subtitle">
+            Chaque projet est présenté de manière factuelle : contexte, architecture, rôle exercé, dépôts associés et statut vérifié. Cliquez sur une réalisation pour consulter sa fiche technique complète.
+          </p>
+        </div>
+
+        <!-- Project Filters -->
+        <div class="filter-bar reveal" role="group" aria-label="Filtrer les réalisations par catégorie">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">
+            Tous <span class="filter-count" data-count="all">7</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="mobile" aria-pressed="false">
+            Applications mobiles <span class="filter-count" data-count="mobile">4</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="web" aria-pressed="false">
+            Applications web <span class="filter-count" data-count="web">5</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="si" aria-pressed="false">
+            Systèmes d'information <span class="filter-count" data-count="si">4</span>
+          </button>
+          <button type="button" class="filter-btn" data-filter="collab" aria-pressed="false">
+            Projets collaboratifs <span class="filter-count" data-count="collab">1</span>
+          </button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+
+          <!-- PROJET A — KÖMA (Featured) -->
+          <article class="project-card project-card-featured reveal" data-project-id="koima" data-categories="mobile web si">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/koima.svg"
+                alt="Schéma de l'écosystème multi-composants Köma : koma_api, koma_mobile, koma_admin et koma_vitrine"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-prod">En production</span>
+                <span class="context-badge">Projet personnel · Bout en bout</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Réalisation majeure · Solution multi-composants</span>
+                  <h3 class="project-title">Köma</h3>
+                </div>
+                <div class="repo-pills" aria-label="Dépôts du projet">
+                  <span class="repo-tag">koma_mobile</span>
+                  <span class="repo-tag">koma_api</span>
+                  <span class="repo-tag">koma_admin</span>
+                  <span class="repo-tag">koma_vitrine</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Solution logicielle complète réalisée individuellement de bout en bout, structurée autour de quatre composants dédiés : une application mobile (<strong>Flutter</strong>), une API backend (<strong>Java</strong>), une interface d'administration (<strong>TypeScript</strong>) et un site vitrine public (<strong>koma_vitrine</strong>) présentant l'écosystème B2B2C d'avantages employés à Bamako.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Problématique</dt>
+                  <dd>Centraliser dans un écosystème unifié les échanges entre entreprises, bénéficiaires et commerçants partenaires. <em class="pending-note">[Détails métier complets à valider]</em></dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Architecture &amp; Rôle</dt>
+                  <dd>Conception et développement en autonomie complète des quatre briques applicatives (mobile, API, back-office et vitrine).</dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">Flutter</span>
+                  <span class="tech-chip">Java</span>
+                  <span class="tech-chip">TypeScript</span>
+                  <span class="tech-chip">HTML / CSS / JS</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://amadoutoure14.github.io/koma_vitrine/" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
+                    <span>Site vitrine</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="koima">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET B — COUTURA -->
+          <article class="project-card reveal" data-project-id="coutura" data-categories="mobile web si">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/coutura.svg"
+                alt="Interface web Angular, application Flutter et API Spring Boot de la solution Coutura"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-done">Projet réalisé</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Solution métier multiplateforme · Phase de test engagée</span>
+                  <h3 class="project-title">Coutura</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">coutura_mobile</span>
+                  <span class="repo-tag">coutura_api</span>
+                  <span class="repo-tag">coutura-web</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Solution de gestion complète destinée aux ateliers de couture : suivi d'atelier, catalogue de modèles, gestion financière, répartition des tâches, collaboration d'équipe, alertes, messagerie instantanée et suivi des activités.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Problématique &amp; Solution</dt>
+                  <dd>Remplacer le suivi manuel des commandes, tâches et finances d'atelier par une plateforme unifiée accessible sur mobile et sur navigateur.</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Architecture</dt>
+                  <dd>API REST <strong>Spring Boot / Java</strong> sur <strong>MySQL</strong> connectée à un client mobile <strong>Flutter</strong> et un portail web <strong>Angular</strong>.</dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">Flutter</span>
+                  <span class="tech-chip">Java</span>
+                  <span class="tech-chip">Spring Boot</span>
+                  <span class="tech-chip">Angular</span>
+                  <span class="tech-chip">MySQL</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="coutura">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET C — PARC -->
+          <article class="project-card reveal" data-project-id="parc" data-categories="web si collab">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/parc.svg"
+                alt="Architecture en trois couches du projet collaboratif Parc : Angular, Java et Docker"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-done">Projet réalisé</span>
+                <span class="status-badge status-team">Réalisation en équipe</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Contexte Telecel Mali · Développement collaboratif</span>
+                  <h3 class="project-title">Parc</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">parc</span>
+                  <span class="repo-tag">parc_api</span>
+                  <span class="repo-tag">parc_docker</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Application web de gestion du parc automobile développée collectivement dans le cadre professionnel de Telecel Mali. Architecture découpée entre une interface web Angular, un backend Java et un environnement conteneurisé sous Docker.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Rôle exercé</dt>
+                  <dd>Contribution collaborative au développement au sein de l'équipe (interface Angular et intégration dans l'environnement applicatif).</dd>
+                </div>
+                <div class="fact-item">
+                  <dt>Confidentialité</dt>
+                  <dd>Présentation volontairement limitée aux choix techniques généraux, dans le respect des règles internes de Telecel Mali.</dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">Angular</span>
+                  <span class="tech-chip">TypeScript</span>
+                  <span class="tech-chip">Java</span>
+                  <span class="tech-chip">Docker</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://github.com/amadoutoure14/parc" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
+                    <span>Dépôt Angular</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="parc">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET D — MYTELECEL -->
+          <article class="project-card reveal" data-project-id="mytelecel" data-categories="mobile">
+            <div class="project-media project-media-contain">
+              <img
+                src="assets/images/projects/mytelecel-app.png"
+                alt="Aperçu de l'interface mobile MyTelecel : Mon compte, Mes services, Offres et SMS Infos"
+                width="900"
+                height="760"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-delivered">Livré</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Application mobile · Écosystème Telecel</span>
+                  <h3 class="project-title">MyTelecel</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">MyTelecel</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Application mobile développée avec <strong>Flutter</strong> permettant aux abonnés d'accéder à leurs services essentiels (gestion de compte, consultation des offres, services et informations SMS) depuis leur smartphone.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Contribution</dt>
+                  <dd>Participation au développement de l'application mobile Flutter. <em class="pending-note">[Périmètre exact des tâches à préciser si souhaité]</em></dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">Flutter</span>
+                  <span class="tech-chip">Dart</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="mytelecel">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET E — MYTELECEL VITRINE -->
+          <article class="project-card reveal" data-project-id="mytelecel-vitrine" data-categories="web">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/mytelecel-vitrine.svg"
+                alt="Interface web statique de la plateforme de téléchargement MyTelecel Vitrine"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-available">Disponible</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Plateforme web · Distribution applicative</span>
+                  <h3 class="project-title">MyTelecel Vitrine</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">MyTelecelVitrine</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Plateforme web légère et statique dédiée à la présentation de l'application mobile MyTelecel et à la mise à disposition directe du fichier d'installation pour les utilisateurs.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Problématique &amp; Solution</dt>
+                  <dd>Offrir un point d'accès web simple, rapide et universel en HTML/CSS permettant de découvrir l'application et de la télécharger en un clic.</dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">HTML5</span>
+                  <span class="tech-chip">CSS3</span>
+                  <span class="tech-chip">GitHub Pages</span>
+                </div>
+                <div class="project-actions">
+                  <a href="https://amadoutoure14.github.io/MyTelecelVitrine/" class="btn btn-sm btn-ghost" target="_blank" rel="noopener noreferrer">
+                    <span>Voir en ligne</span>
+                    <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
+                  </a>
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="mytelecel-vitrine">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET F — DFC / DTFC -->
+          <article class="project-card reveal" data-project-id="dtfc" data-categories="web">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/dtfc.svg"
+                alt="Structure éditoriale du projet de création web DFC / DTFC sous WordPress"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-done">Projet réalisé</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Création web · CMS</span>
+                  <h3 class="project-title">DFC / DTFC</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">dt-fc</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Projet de création et de mise en ligne d'un site web structuré avec <strong>WordPress</strong>, orienté vers la présentation claire des contenus et l'autonomie d'édition.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>Périmètre</dt>
+                  <dd>Réalisation web sous WordPress. <em class="pending-note">[Détails complémentaires et captures à compléter après validation]</em></dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">WordPress</span>
+                  <span class="tech-chip">Création web</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="dtfc">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- PROJET G — WASSA / E-POISSONNERIE -->
+          <article class="project-card reveal" data-project-id="wassa" data-categories="mobile si">
+            <div class="project-media">
+              <img
+                src="assets/images/projects/wassa.svg"
+                alt="Schéma architectural Wassa et api-epoissonnerie reliant mobile Flutter et API Java"
+                width="800"
+                height="500"
+                loading="lazy"
+              >
+              <div class="project-badges">
+                <span class="status-badge status-pending">Statut à confirmer</span>
+              </div>
+            </div>
+
+            <div class="project-body">
+              <div class="project-head">
+                <div>
+                  <span class="project-kicker">Mise en relation · Filière poissonnerie en ligne</span>
+                  <h3 class="project-title">Wassa / E-Poissonnerie</h3>
+                </div>
+                <div class="repo-pills">
+                  <span class="repo-tag">Wassa</span>
+                  <span class="repo-tag">api-epoissonnerie</span>
+                </div>
+              </div>
+
+              <p class="project-summary">
+                Projet composé d'une application mobile (<strong>Flutter</strong>) et d'une API backend (<strong>Java</strong>) visant à mettre en relation les acteurs de la poissonnerie en ligne.
+              </p>
+
+              <dl class="project-quick-facts">
+                <div class="fact-item">
+                  <dt>État d'analyse</dt>
+                  <dd>Les dépôts n'étant pas publics, les fonctionnalités précises et le niveau d'avancement restent <em class="pending-note">[à confirmer après analyse des dépôts]</em>.</dd>
+                </div>
+              </dl>
+
+              <div class="project-footer">
+                <div class="tag-row">
+                  <span class="tech-chip">Flutter</span>
+                  <span class="tech-chip">Java</span>
+                  <span class="tech-chip">API REST</span>
+                </div>
+                <div class="project-actions">
+                  <button type="button" class="btn btn-sm btn-primary js-open-project" data-project="wassa">
+                    <span>Fiche détaillée</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 — COMPÉTENCES TECHNIQUES -->
+    <section class="section section-alt" id="competences" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">04 / Compétences techniques</span>
+          <h2 class="section-title" id="skills-heading">Savoir-faire technique par domaine</h2>
+          <p class="section-subtitle">
+            Technologies et environnements mobilisés dans mes réalisations logicielles et mon activité quotidienne dans les télécommunications.
+          </p>
+        </div>
+
+        <div class="skills-grid">
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">01</span>
+              <h3>Développement backend</h3>
+            </div>
+            <p class="skill-summary">Conception d'API REST structurées, logique métier côté serveur et persistance relationnelle.</p>
+            <ul class="skill-list">
+              <li>Java</li>
+              <li>Spring Boot</li>
+              <li>API REST</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">02</span>
+              <h3>Développement frontend</h3>
+            </div>
+            <p class="skill-summary">Interfaces web modernes, tableaux de bord de gestion et intégration sémantique responsive.</p>
+            <ul class="skill-list">
+              <li>Angular</li>
+              <li>TypeScript</li>
+              <li>JavaScript</li>
+              <li>HTML5 / CSS3</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">03</span>
+              <h3>Développement mobile</h3>
+            </div>
+            <p class="skill-summary">Applications multiplateformes orientées usage terrain et consommation d'API.</p>
+            <ul class="skill-list">
+              <li>Flutter</li>
+              <li>Dart</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">04</span>
+              <h3>Bases de données</h3>
+            </div>
+            <p class="skill-summary">Modélisation relationnelle, requêtage et intégration dans les services applicatifs.</p>
+            <ul class="skill-list">
+              <li>MySQL</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">05</span>
+              <h3>DevOps et Cloud</h3>
+            </div>
+            <p class="skill-summary">Conteneurisation, gestion de versions, déploiement statique et bases d'architecture cloud AWS.</p>
+            <ul class="skill-list">
+              <li>Docker</li>
+              <li>AWS</li>
+              <li>Git / GitHub</li>
+              <li>Bash</li>
+            </ul>
+          </article>
+
+          <article class="skill-card reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">06</span>
+              <h3>Réseaux et télécommunications</h3>
+            </div>
+            <p class="skill-summary">Socle réseau, systèmes Linux et exposition aux architectures cœur de facturation opérateur.</p>
+            <ul class="skill-list">
+              <li>LAN / WAN</li>
+              <li>Linux</li>
+              <li>Diagnostic réseau</li>
+              <li>Intelligent Network (IN)</li>
+              <li>Convergent Billing System (CBS)</li>
+              <li>Automatisation</li>
+            </ul>
+          </article>
+
+          <article class="skill-card skill-card-wide reveal">
+            <div class="skill-card-head">
+              <span class="skill-index">07</span>
+              <h3>Intelligence artificielle appliquée au développement</h3>
+            </div>
+            <p class="skill-summary">Intégration raisonnée d'assistants et d'agents de codage pour accélérer la structuration, les tests et la maintenance tout en gardant la maîtrise technique.</p>
+            <ul class="skill-list">
+              <li>Codex</li>
+              <li>Agents IA</li>
+              <li>Développement assisté par intelligence artificielle</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6 — FORMATION ET CERTIFICATIONS -->
+    <section class="section" id="formations" aria-labelledby="edu-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">05 / Formation et certifications</span>
+          <h2 class="section-title" id="edu-heading">Parcours académique, qualifications et certifications</h2>
+          <p class="section-subtitle">
+            Distinction claire entre diplôme universitaire, qualification professionnelle, certification officielle AWS et attestation de formation.
+          </p>
+        </div>
+
+        <div class="edu-grid">
+          <!-- 1. AWS Certified Cloud Practitioner -->
+          <article class="edu-card edu-card-cert reveal">
+            <div class="edu-card-top">
+              <img src="assets/images/certificates/aws-cloud-practitioner.svg" alt="Badge AWS Certified Cloud Practitioner" width="56" height="56" loading="lazy" class="edu-emblem">
+              <span class="edu-type-tag edu-type-cert">Certification professionnelle</span>
+            </div>
+            <h3 class="edu-title">AWS Certified Cloud Practitioner</h3>
+            <p class="edu-org">Amazon Web Services (AWS)</p>
+            <dl class="edu-meta">
+              <div>
+                <dt>Obtention</dt>
+                <dd>8 juillet 2024</dd>
+              </div>
+              <div>
+                <dt>Validité</dt>
+                <dd>Jusqu'au 8 juillet 2027</dd>
+              </div>
+            </dl>
+            <p class="edu-proof-note">Justificatif PDF non joint au dépôt (disponible sur demande).</p>
+          </article>
+
+          <!-- 2. Licence professionnelle -->
+          <article class="edu-card reveal">
+            <div class="edu-card-top">
+              <img src="assets/images/certificates/licence-intec-sup.svg" alt="Insigne diplôme INTEC SUP" width="56" height="56" loading="lazy" class="edu-emblem">
+              <span class="edu-type-tag">Diplôme universitaire</span>
+            </div>
+            <h3 class="edu-title">Licence professionnelle en Réseaux et Télécommunications</h3>
+            <p class="edu-org">INTEC SUP — Bamako</p>
+            <dl class="edu-meta">
+              <div>
+                <dt>Année universitaire</dt>
+                <dd>2022–2023</dd>
+              </div>
+              <div>
+                <dt>Mention</dt>
+                <dd>Bien · Délivré le 20 octobre 2023</dd>
+              </div>
+            </dl>
+            <p class="edu-proof-note">Justificatif PDF non joint au dépôt (disponible sur demande).</p>
+          </article>
+
+          <!-- 3. CQP ODK -->
+          <article class="edu-card reveal">
+            <div class="edu-card-top">
+              <img src="assets/images/certificates/odk-web-mobile.svg" alt="Insigne certificat Orange Digital Kalanso" width="56" height="56" loading="lazy" class="edu-emblem">
+              <span class="edu-type-tag">Qualification professionnelle</span>
+            </div>
+            <h3 class="edu-title">Certificat de qualification professionnelle — Développeur Web Mobile</h3>
+            <p class="edu-org">Orange Digital Kalanso · Promotion 3</p>
+            <dl class="edu-meta">
+              <div>
+                <dt>Formation</dt>
+                <dd>24 avril – 6 décembre 2023</dd>
+              </div>
+              <div>
+                <dt>Certification</dt>
+                <dd>Examen réussi · Délivré le 5 janvier 2024</dd>
+              </div>
+            </dl>
+            <p class="edu-proof-note">Justificatif PDF non joint au dépôt (disponible sur demande).</p>
+          </article>
+
+          <!-- 4. AWS re/Start -->
+          <article class="edu-card reveal">
+            <div class="edu-card-top">
+              <img src="assets/images/certificates/aws-restart.svg" alt="Insigne attestation de formation AWS re/Start" width="56" height="56" loading="lazy" class="edu-emblem">
+              <span class="edu-type-tag edu-type-training">Attestation de formation</span>
+            </div>
+            <h3 class="edu-title">AWS re/Start P5 — Cloud Computing</h3>
+            <p class="edu-org">Orange Digital Center — Bamako</p>
+            <dl class="edu-meta">
+              <div>
+                <dt>Période</dt>
+                <dd>Avril – juillet 2024</dd>
+              </div>
+              <div>
+                <dt>Nature</dt>
+                <dd>Parcours de formation préparatoire (distinct de la certification AWS)</dd>
+              </div>
+            </dl>
+            <p class="edu-proof-note">Justificatif PDF non joint au dépôt (disponible sur demande).</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7 — CONTACT -->
+    <section class="section section-alt" id="contact" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="contact-layout">
+          <div class="contact-info reveal">
+            <span class="section-eyebrow">06 / Contact</span>
+            <h2 class="section-title" id="contact-heading">Échanger autour d'un projet ou d'une opportunité</h2>
+            <p class="contact-lead">
+              Disponible pour discuter de projets logiciels, de développements web/mobiles ou d'échanges professionnels autour des systèmes d'information et des télécommunications.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-card">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">E-mail</span>
+                  <a href="mailto:amadouit223@gmail.com" class="contact-value">amadouit223@gmail.com</a>
+                </div>
+                <button type="button" class="copy-btn" id="copy-email-btn" data-copy="amadouit223@gmail.com" aria-label="Copier l'adresse e-mail">
+                  Copier
+                </button>
+              </div>
+
+              <a href="https://wa.me/22399314045" class="contact-card contact-card-link" target="_blank" rel="noopener noreferrer">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">WhatsApp</span>
+                  <span class="contact-value">+223 99 31 40 45</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="tel:+22399314045" class="contact-card contact-card-link">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">Téléphone</span>
+                  <span class="contact-value">+223 99 31 40 45</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+
+              <a href="https://github.com/amadoutoure14" class="contact-card contact-card-link" target="_blank" rel="noopener noreferrer">
+                <div class="contact-card-icon" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+                </div>
+                <div class="contact-card-body">
+                  <span class="contact-label">GitHub</span>
+                  <span class="contact-value">github.com/amadoutoure14</span>
+                </div>
+                <span class="contact-arrow" aria-hidden="true">↗</span>
+              </a>
+            </div>
+
+            <div class="contact-cta-row">
+              <a href="assets/documents/cv-amadou-toure.pdf" class="btn btn-primary" download="CV-Amadou-Toure.pdf">
+                <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                <span>Télécharger mon CV (PDF)</span>
+              </a>
+              <span class="contact-location-note">Basé à Bamako, Mali</span>
+            </div>
+          </div>
+
+          <!-- Static-honest mailto message composer -->
+          <div class="contact-composer reveal reveal-delay-1">
+            <h3 class="composer-title">Préparer un e-mail direct</h3>
+            <p class="composer-note">
+              Ce site étant statique sur GitHub Pages, la validation ci-dessous ouvre votre messagerie locale pré-remplie (aucun envoi serveur simulé).
+            </p>
+            <form id="mailto-composer" class="composer-form" novalidate>
+              <div class="form-field">
+                <label for="msg-name">Votre nom</label>
+                <input type="text" id="msg-name" name="name" placeholder="Ex. Moussa Traoré" autocomplete="name" required>
+              </div>
+              <div class="form-field">
+                <label for="msg-subject">Objet</label>
+                <input type="text" id="msg-subject" name="subject" placeholder="Ex. Projet applicatif / Collaboration" required>
+              </div>
+              <div class="form-field">
+                <label for="msg-body">Message</label>
+                <textarea id="msg-body" name="message" rows="4" placeholder="Décrivez brièvement votre besoin ou l'objet de votre prise de contact..." required></textarea>
+              </div>
+              <p class="form-feedback" id="composer-feedback" role="status" aria-live="polite"></p>
+              <div class="composer-actions">
+                <button type="submit" class="btn btn-primary">
+                  <span>Ouvrir dans mon client e-mail</span>
+                </button>
+                <a href="https://wa.me/22399314045" class="btn btn-outline" target="_blank" rel="noopener noreferrer">
+                  <span>Écrire sur WhatsApp</span>
+                </a>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/icons/monogram.svg" alt="" width="28" height="28">
+        <div>
+          <p class="footer-name">Amadou Touré</p>
+          <p class="footer-meta">Software Developer | Information Systems &amp; Telecommunications · Bamako, Mali</p>
+        </div>
+      </div>
+
+      <nav class="footer-links" aria-label="Liens de pied de page">
+        <a href="#apropos">À propos</a>
+        <a href="#experiences">Parcours</a>
+        <a href="#projets">Réalisations</a>
+        <a href="#competences">Compétences</a>
+        <a href="https://github.com/amadoutoure14" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="assets/documents/cv-amadou-toure.pdf" download="CV-Amadou-Toure.pdf">CV PDF</a>
+      </nav>
+
+      <p class="footer-copy">&copy; <span id="current-year">2026</span> Amadou Touré. Site statique hébergé sur GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <!-- Project Detailed Case-Study Modal -->
+  <div class="project-modal" id="project-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-panel" tabindex="-1">
+      <header class="modal-header">
+        <div class="modal-header-meta">
+          <span class="modal-kicker" id="modal-kicker"></span>
+          <div class="modal-badges" id="modal-badges"></div>
+        </div>
+        <button type="button" class="modal-close" id="modal-close" aria-label="Fermer la fiche projet">
+          <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+
+      <div class="modal-content" id="modal-content">
+        <h2 class="modal-title" id="modal-title"></h2>
+        <p class="modal-description" id="modal-description"></p>
+
+        <figure class="modal-figure" id="modal-figure" hidden>
+          <img alt="" id="modal-image" class="modal-img">
+        </figure>
+
+        <div class="modal-case-grid">
+          <section class="case-block">
+            <h3>Problématique</h3>
+            <p id="modal-problem"></p>
+          </section>
+          <section class="case-block">
+            <h3>Solution apportée</h3>
+            <p id="modal-solution"></p>
+          </section>
+        </div>
+
+        <section class="case-block">
+          <h3>Fonctionnalités principales</h3>
+          <ul class="case-list" id="modal-features"></ul>
+        </section>
+
+        <div class="modal-case-grid">
+          <section class="case-block">
+            <h3>Architecture technique</h3>
+            <p id="modal-architecture"></p>
+          </section>
+          <section class="case-block">
+            <h3>Mon rôle dans le projet</h3>
+            <p id="modal-role"></p>
+          </section>
+        </div>
+
+        <div class="modal-meta-footer">
+          <div>
+            <span class="meta-label">Technologies</span>
+            <div class="tag-row" id="modal-tech"></div>
+          </div>
+          <div>
+            <span class="meta-label">Dépôts associés</span>
+            <div class="repo-pills" id="modal-repos"></div>
+          </div>
+        </div>
+
+        <div class="modal-note" id="modal-note" hidden></div>
+
+        <div class="modal-actions" id="modal-actions"></div>
+      </div>
+
+      <footer class="modal-nav-footer">
+        <button type="button" class="btn btn-sm btn-ghost" id="modal-prev">← Projet précédent</button>
+        <button type="button" class="btn btn-sm btn-ghost" id="modal-next">Projet suivant →</button>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Scripts (relative paths, deferred) -->
+  <script src="js/main.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+</body>
+</html>

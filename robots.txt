@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Remplacez <nom-du-repository> par le nom exact de votre nouveau dépôt GitHub Pages :
+Sitemap: https://amadoutoure14.github.io/nom-du-repository/sitemap.xml

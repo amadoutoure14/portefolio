@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Présentation multiplateforme de la solution Coutura">
+  <defs>
+    <linearGradient id="bg-coutura" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#191614"/>
+      <stop offset="100%" stop-color="#27211D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#bg-coutura)"/>
+
+  <!-- Top bar -->
+  <text x="44" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#D98A4E" letter-spacing="0.8">SOLUTION MÉTIER • ATELIERS DE COUTURE</text>
+  <text x="756" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#A89F97">WEB • MOBILE • API</text>
+
+  <!-- Web Dashboard Frame -->
+  <rect x="44" y="84" width="490" height="354" rx="12" fill="#211C19" stroke="#3D342E" stroke-width="1.4"/>
+  <rect x="44" y="84" width="490" height="36" rx="12" fill="#2A2420"/>
+  <circle cx="68" cy="102" r="5" fill="#6E5D52"/>
+  <circle cx="86" cy="102" r="5" fill="#6E5D52"/>
+  <circle cx="104" cy="102" r="5" fill="#6E5D52"/>
+  <text x="128" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#A89F97">coutura-web — Angular</text>
+
+  <!-- Sidebar inside web frame -->
+  <rect x="58" y="134" width="126" height="288" rx="8" fill="#1A1614"/>
+  <rect x="70" y="150" width="102" height="26" rx="6" fill="#C26D2D" fill-opacity="0.22" stroke="#C26D2D" stroke-opacity="0.6"/>
+  <text x="82" y="167" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" font-weight="600" fill="#F2D1B3">Atelier</text>
+  <text x="82" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A89F97">Modèles</text>
+  <text x="82" y="232" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A89F97">Tâches &amp; Équipe</text>
+  <text x="82" y="262" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A89F97">Finances</text>
+  <text x="82" y="292" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A89F97">Messagerie</text>
+  <text x="82" y="322" font-family="system-ui, -apple-system, sans-serif" font-size="11.5" fill="#A89F97">Notifications</text>
+
+  <!-- Content cards inside web frame -->
+  <rect x="200" y="134" width="152" height="84" rx="8" fill="#2A231F" stroke="#3E352F"/>
+  <text x="214" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#D98A4E">MODÈLES</text>
+  <text x="214" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F7F4F0">Catalogue &amp; coupes</text>
+  <text x="214" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#A89F97">Suivi des commandes</text>
+
+  <rect x="364" y="134" width="154" height="84" rx="8" fill="#2A231F" stroke="#3E352F"/>
+  <text x="378" y="158" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#5EB5C4">ACTIVITÉS</text>
+  <text x="378" y="182" font-family="system-ui, -apple-system, sans-serif" font-size="14" font-weight="600" fill="#F7F4F0">Tâches &amp; équipe</text>
+  <text x="378" y="202" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#A89F97">Collaboration interne</text>
+
+  <rect x="200" y="232" width="318" height="92" rx="8" fill="#2A231F" stroke="#3E352F"/>
+  <text x="216" y="256" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#A89F97">GESTION FINANCIÈRE &amp; ALERTES</text>
+  <rect x="216" y="272" width="210" height="8" rx="4" fill="#C26D2D" fill-opacity="0.7"/>
+  <rect x="216" y="290" width="150" height="8" rx="4" fill="#4EA8B8" fill-opacity="0.65"/>
+  <rect x="216" y="308" width="260" height="6" rx="3" fill="#3D342E"/>
+
+  <!-- Backend pill -->
+  <rect x="200" y="340" width="318" height="82" rx="8" fill="#181412" stroke="#4A3D34"/>
+  <text x="216" y="366" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#D98A4E">coutura_api</text>
+  <text x="216" y="388" font-family="system-ui, -apple-system, sans-serif" font-size="13.5" font-weight="600" fill="#F7F4F0">Java • Spring Boot • MySQL</text>
+  <text x="216" y="407" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#A89F97">API REST unifiée pour mobile &amp; web</text>
+
+  <!-- Mobile Frame -->
+  <rect x="562" y="102" width="194" height="336" rx="22" fill="#151210" stroke="#4D423A" stroke-width="2"/>
+  <rect x="634" y="116" width="50" height="5" rx="2.5" fill="#3D342E"/>
+  <text x="582" y="152" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#5EB5C4">coutura_mobile</text>
+  <text x="582" y="174" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#F7F4F0">Flutter App</text>
+
+  <rect x="582" y="196" width="154" height="54" rx="8" fill="#25201C" stroke="#3D342E"/>
+  <text x="594" y="218" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#F7F4F0">Atelier &amp; tâches</text>
+  <text x="594" y="236" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#A89F97">Suivi temps réel</text>
+
+  <rect x="582" y="262" width="154" height="54" rx="8" fill="#25201C" stroke="#3D342E"/>
+  <text x="594" y="284" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#F7F4F0">Messagerie</text>
+  <text x="594" y="302" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#A89F97">Alertes &amp; notifications</text>
+
+  <rect x="582" y="328" width="154" height="54" rx="8" fill="#25201C" stroke="#3D342E"/>
+  <text x="594" y="350" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#F7F4F0">Finances</text>
+  <text x="594" y="368" font-family="system-ui, -apple-system, sans-serif" font-size="10.5" fill="#A89F97">Activités de l'atelier</text>
+</svg>

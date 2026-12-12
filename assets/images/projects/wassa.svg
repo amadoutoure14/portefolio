@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Architecture envisagée pour Wassa et api-epoissonnerie">
+  <defs>
+    <linearGradient id="bg-wassa" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0D1C24"/>
+      <stop offset="100%" stop-color="#132B36"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" rx="16" fill="url(#bg-wassa)"/>
+
+  <text x="44" y="52" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#67C2D1" letter-spacing="0.8">MISE EN RELATION • FILIÈRE POISSONNERIE</text>
+  <text x="756" y="52" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#8BA1B0">FLUTTER • JAVA</text>
+
+  <!-- Node 1: Acteurs -->
+  <rect x="56" y="156" width="196" height="184" rx="12" fill="#142C38" stroke="#2D576B" stroke-dasharray="5 4" stroke-width="1.4"/>
+  <text x="80" y="196" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#67C2D1">ACTEURS</text>
+  <text x="80" y="226" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">Filière locale</text>
+  <text x="80" y="254" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#9BB3C2">Mise en relation</text>
+  <text x="80" y="274" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#9BB3C2">des acteurs en ligne</text>
+  <text x="80" y="316" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7892A3">Analyse à compléter</text>
+
+  <!-- Connector 1 -->
+  <path d="M 252 248 L 302 248" stroke="#4EA8B8" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+  <!-- Node 2: Mobile -->
+  <rect x="302" y="136" width="196" height="224" rx="12" fill="#173342" stroke="#4EA8B8" stroke-width="1.4"/>
+  <text x="326" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#67C2D1">APPLICATION MOBILE</text>
+  <text x="326" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="20" font-weight="700" fill="#F1F5F9">Wassa</text>
+  <text x="326" y="236" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#9BB3C2">Client mobile Flutter</text>
+  <line x1="326" y1="264" x2="474" y2="264" stroke="#284D5F"/>
+  <text x="326" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">Flutter / Dart</text>
+  <text x="326" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7892A3">Dépôt : Wassa</text>
+
+  <!-- Connector 2 -->
+  <path d="M 498 248 L 548 248" stroke="#D98A4E" stroke-width="1.6" stroke-dasharray="4 4"/>
+
+  <!-- Node 3: API -->
+  <rect x="548" y="136" width="196" height="224" rx="12" fill="#173342" stroke="#D98A4E" stroke-width="1.4"/>
+  <text x="572" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#D98A4E">BACKEND API</text>
+  <text x="572" y="208" font-family="system-ui, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#F1F5F9">api-epoissonnerie</text>
+  <text x="572" y="236" font-family="system-ui, -apple-system, sans-serif" font-size="12.5" fill="#9BB3C2">Services backend Java</text>
+  <line x1="572" y1="264" x2="720" y2="264" stroke="#284D5F"/>
+  <text x="572" y="294" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#CBD5E1">Java • API REST</text>
+  <text x="572" y="330" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#7892A3">Statut à confirmer</text>
+</svg>
